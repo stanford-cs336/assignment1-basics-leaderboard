@@ -227,3 +227,11 @@ Stanford class leaderboard (Spring 2026) - 0.75 B200 hours
 | naive baseline |            5.00 |      |                          Verified |
 
 </details>
+
+## External H200 benchmark submitted for review
+
+This entry is pending maintainer review of eligibility and placement.
+
+| Name | Validation Loss | Link | Verification status |
+| --- | ---: | --- | --- |
+| yiyualt | 3.650641 | [Validation loss curve](./images/yiyualt-h200-openwebtext-b128.png) | |
