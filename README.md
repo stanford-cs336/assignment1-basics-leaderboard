@@ -196,6 +196,7 @@ Stanford class leaderboard (Spring 2026) - 0.75 B200 hours
 | Ken Liu | 3.47 | https://api.wandb.ai/links/kenziyuliu/3z1f54qp |  |
 | Kaitlyn Wang | 3.50 | https://api.wandb.ai/links/kaitwang-stanford-university/wgigpj6h |  |
 | Sai Konkimalla | 3.51 | https://api.wandb.ai/links/sai-konk/yf8ashf0 |  |
+| Yingxin Zhang | 3.54 | [https://forge.coreweave.com/wandb/yz3202-columbia-university/cs336-assignment-1/reports/CS336-Assignment-1-Leaderboard--VmlldzoxODQ4NDQ2NQ] |  |
 | Radostin Cholakov | 3.55 | https://api.wandb.ai/links/radi-cho/mrr13237 |  |
 | Sally Zhu | 3.55 | https://api.wandb.ai/links/sallyzhu-stanford-university/s6sd95zh |
 | Ziqing Huang | 3.55 | https://api.wandb.ai/links/tyltto/505dcz72|
